@@ -169,7 +169,7 @@ git push
 
 ### Before
 
-> git, python, 머신러닝, vision 등 기술을 잘 배워서 데이터분석이나 개발쪽 직무로 나아가도록 노력하겠습니다.1234
+> git, python, 머신러닝, vision 등 기술을 잘 배워서 데이터분석이나 개발쪽 직무로 나아가도록 노력하겠습니다.
 
 ### During
 
